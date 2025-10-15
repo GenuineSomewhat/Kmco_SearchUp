@@ -1,0 +1,13 @@
+{
+    "homepage": "searchup:home",
+    "search_engine": "Google",
+    "developer": 1,
+    "theme": "default_dark.sup",
+    "custom_theme": {
+        "background": "#1e1e1e",
+        "text": "#ffffff",
+        "accent": "#0078d7"
+    },
+    "dark_mode": true,
+    "custom_search_url": "wikipedia.org/wiki/%s"
+}

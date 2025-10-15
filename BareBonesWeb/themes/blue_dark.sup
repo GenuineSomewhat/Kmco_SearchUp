@@ -1,0 +1,16 @@
+{
+    "name": "Blue Dark",
+    "dark": {
+        "background": "#1a1a2e",
+        "secondary_background": "#242442",
+        "text": "#ffffff",
+        "accent": "#4287f5",
+        "hover_background": "#2d2d52",
+        "icon": "#ffffff",
+        "progress_bar": {
+            "background": "transparent",
+            "progress": "#4287f5",
+            "height": "3px"
+        }
+    }
+}

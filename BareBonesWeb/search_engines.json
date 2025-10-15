@@ -1,0 +1,25 @@
+{
+    "default": {
+        "Google": {
+            "url": "https://www.google.com/search?q=%s",
+            "favicon_path": "https://www.google.com/images/branding/googleg/1x/googleg_standard_color_128dp.png",
+            "default": true
+        },
+        "Bing": {
+            "url": "https://www.bing.com/search?q=%s",
+            "favicon_path": "https://www.bing.com/favicon.ico",
+            "default": true
+        },
+        "DuckDuckGo": {
+            "url": "https://duckduckgo.com/?q=%s",
+            "favicon_path": "https://duckduckgo.com/favicon.ico",
+            "default": true
+        },
+        "Wikipedia": {
+            "url": "https://en.wikipedia.org/wiki/%s",
+            "favicon_path": "https://en.wikipedia.org/favicon.ico",
+            "default": true
+        }
+    },
+    "custom": {}
+}

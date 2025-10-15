@@ -1,0 +1,12 @@
+{
+    "minimize_icon": "icons/minimize.svg",
+    "maximize_icon": "icons/maximize.svg",
+    "close_icon": "icons/close.svg",
+    "close_hover_icon": "icons/close_red.svg",
+    "back_icon": "icons/arrow_back.svg",
+    "forward_icon": "icons/arrow_forward.svg",
+    "search_icon": "icons/search.svg",
+    "settings_icon": "icons/settings.svg",
+    "home_icon": "icons/home.svg",
+    "new_tab_icon": "icons/new_tab.svg"
+}

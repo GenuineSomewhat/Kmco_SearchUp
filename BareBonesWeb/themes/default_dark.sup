@@ -1,0 +1,21 @@
+{
+    "name": "Default Dark",
+    "dark": {
+        "background": "#1e1e1e",
+        "secondary_background": "#2d2d2d",
+        "text": "#ffffff",
+        "accent": "#0078d7",
+        "hover_background": "#3d3d3d",
+        "icon": "#ffffff",
+        "progress_bar": {
+            "background": "transparent",
+            "progress": "qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #00ff00, stop:1 #00ffff)",
+            "height": "3px"
+        },
+        "button_rounding": {
+            "radius": "4px",
+            "url_bar_radius": "25px",
+            "window_controls_radius": "4px"
+        }
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "name": "High Contrast",
+    "dark": {
+        "background": "#000000",
+        "secondary_background": "#1a1a1a",
+        "text": "#ffffff",
+        "accent": "#1aebff",
+        "hover_background": "#2d2d2d",
+        "icon": "#ffffff",
+        "control_background": "#ffffff",
+        "control_hover": "#1aebff",
+        "progress_bar": {
+            "background": "transparent",
+            "progress": "#1aebff",
+            "height": "3px"
+        }
+    }
+}
